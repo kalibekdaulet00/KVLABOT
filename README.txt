@@ -1,0 +1,1 @@
+KFLA v4: 15 clubs, 30 rounds, one round/day, player stats and 1-100 ratings. Build: pip install -r requirements.txt ; Start: gunicorn bot:app ; ENV BOT_TOKEN, SERVICE_URL. @dauka_ae owner.
